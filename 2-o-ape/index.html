@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yara Rodrigues | Psicoterapia para mulheres jovens</title>
+<meta name="description" content="Psicoterapia online baseada em evidências para mulheres jovens.">
+<meta name="theme-color" content="#d40c2b">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Yara Rodrigues | Psicoterapia para mulheres jovens">
+<meta property="og:description" content="Um espaço seguro para compreender seus sentimentos e viver a vida adulta com mais consciência.">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="preload" href="fonts/brewlogic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="pular" href="#conteudo" data-t="skip">Pular para o conteúdo</a>
+
+<header class="topo">
+  <a class="marca" href="#inicio" aria-label="Yara Rodrigues"><img class="l-escura" src="img/logo-vinho.webp" alt="" width="566" height="192"><img class="l-clara" src="img/logo-areia.webp" alt="" width="566" height="192"></a>
+  <button class="abre" type="button" aria-expanded="false" aria-controls="menu" data-aria="menuLabel" aria-label="Abrir menu"><svg viewBox="0 0 32 20" aria-hidden="true"><path d="M2 5h28M2 15h28"/></svg></button>
+  <div class="menu" id="menu">
+    <nav aria-label="Principal">
+      <a href="#sobre" data-t="navAbout">Sobre</a><a href="#ajuda" data-t="navHelp">Como posso te ajudar</a><a href="#processo" data-t="navTherapy">Psicoterapia</a><a href="#duvidas" data-t="navFaq">Dúvidas</a>
+    </nav>
+    <div class="idiomas" role="group" data-aria="langLabel" aria-label="Idioma"><button type="button" data-lang="pt">PT</button><button type="button" data-lang="es">ES</button><button type="button" data-lang="en">EN</button></div>
+    <a class="botao" href="#contato" data-t="schedule">Agendar conversa</a>
+  </div>
+</header>
+
+<canvas id="ape" aria-hidden="true"></canvas>
+
+<div class="relogio" aria-hidden="true"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="29"/><path d="M32 7v5M32 52v5M7 32h5M52 32h5"/><g class="ponteiro-h"><path d="M32 32V19"/></g><g class="ponteiro-m"><path d="M32 32V12"/></g></svg><span class="hora-txt"></span></div>
+
+<main id="conteudo">
+  <section class="hero" id="inicio" data-ceu="#d40c2b" data-tom="escuro">
+    <div class="palco" data-vista="tudo"></div>
+    <div class="txt">
+      <h1><span data-t="hero1">Transformando a vida adulta na</span> <em data-t="hero2">cereja do bolo.</em></h1>
+      <p class="lide" data-t="heroText"></p>
+      <div class="acoes"><a class="botao" href="#contato" data-t="schedule">Agendar conversa</a><a class="simples" data-wa href="#contato" data-t="waMain">Conversar no WhatsApp</a></div>
+    </div>
+    <p class="visita" data-t="visita"></p>
+  </section>
+  <nav class="rotulos" aria-label="Cômodos">
+    <a href="#espelho" data-sala="espelho" data-t="r1"></a><a href="#boletos" data-sala="boletos" data-t="r2"></a><a href="#armario" data-sala="armario" data-t="r3"></a><a href="#cafe" data-sala="cafe" data-t="r4"></a><a href="#processo" data-sala="sessao" data-t="r5"></a><a href="#contato" data-sala="porta" data-t="r6"></a>
+  </nav>
+
+  <section class="empatia" data-ceu="#ffa9c0">
+    <div class="palco" data-vista="alto"></div>
+    <div class="txt">
+      <h2 data-h="empathyTitle">Talvez você esteja tentando<br>dar conta de tudo <em>sozinha</em>.</h2>
+      <ul><li data-t="pain1"></li><li data-t="pain2"></li><li data-t="pain3"></li></ul>
+      <p class="vira" data-t="humanTitle"></p><p class="lide" data-t="humanText"></p>
+    </div>
+  </section>
+
+  <section class="ajuda" id="ajuda" data-ceu="#ffa9c0"><div class="txt"><h2 data-h="helpTitle">Como posso<br>te <em>ajudar</em></h2><p class="lide" data-t="helpIntro"></p></div></section>
+
+  <section class="comodo" id="espelho" data-ceu="#dcbbe2"><div class="palco" data-vista="espelho"></div><div class="txt"><h3 data-t="selfEsteem"></h3><p data-t="selfEsteemText"></p></div></section>
+  <section class="comodo inv" id="boletos" data-ceu="#e6b84a"><div class="palco" data-vista="boletos"></div><div class="txt"><h3 data-t="anxiety"></h3><p data-t="anxietyText"></p></div></section>
+  <section class="comodo" id="armario" data-ceu="#b7d8fe"><div class="palco" data-vista="armario"></div><div class="txt"><h3 data-t="identity"></h3><p data-t="identityText"></p></div></section>
+  <section class="comodo inv" id="cafe" data-ceu="#ff97b3"><div class="palco" data-vista="cafe"></div><div class="txt"><h3 data-t="relationships"></h3><p data-t="relationshipsText"></p></div></section>
+
+  <section class="processo" id="processo" data-ceu="#570338" data-tom="escuro">
+    <div class="palco" data-vista="sessao"></div>
+    <div class="txt">
+      <h2 data-h="processTitle"></h2><p class="lide" data-t="processIntro"></p>
+      <ol>
+        <li><h3 data-t="step1Title"></h3><p data-t="step1Text"></p></li>
+        <li><h3 data-t="step2Title"></h3><p data-t="step2Text"></p></li>
+        <li><h3 data-t="step3Title"></h3><p data-t="step3Text"></p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sobre" id="sobre" data-ceu="#570338" data-tom="escuro">
+    <div class="palco" data-vista="tela"></div>
+    <div class="txt">
+      <h2><em data-t="greet">Prazer,</em> Yara Rodrigues</h2>
+      <p class="crp"><span data-t="footerRole">Psicóloga</span> · CRP 06/222615</p>
+      <p data-t="about1"></p><p data-t="about2"></p><p data-t="about3"></p>
+      <a class="simples" href="#contato" data-t="startTherapy">Iniciar psicoterapia</a>
+    </div>
+  </section>
+
+  <section class="percurso">
+    <figure><img src="img/yara-limoes.webp" width="1160" height="1330" alt="Yara Rodrigues, psicóloga clínica" loading="lazy"></figure>
+    <div class="txt">
+      <h2 data-t="experienceTitle">Experiência profissional</h2>
+      <ol>
+        <li><h3 data-t="experience1Role"></h3><p class="ano" data-t="experience1Year"></p><p data-t="experience1Text"></p></li>
+        <li><h3 data-t="experience2Role"></h3><p class="ano" data-t="experience2Year"></p><p data-t="experience2Text"></p></li>
+        <li><h3 data-t="experience3Role"></h3><p class="ano" data-t="experience3Year"></p><p data-t="experience3Text"></p></li>
+        <li><h3 data-t="experience4Role"></h3><p class="ano" data-t="experience4Year"></p><p data-t="experience4Text"></p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="duvidas" id="duvidas" data-ceu="#e6b84a">
+    <div class="palco" data-vista="geladeira"></div>
+    <div class="txt"><h2 data-h="faqTitle"></h2><div class="lista">
+        <details><summary data-t="q1"></summary><div data-h="a1"></div></details>
+        <details><summary data-t="q2"></summary><div data-h="a2"></div></details>
+        <details><summary data-t="q3"></summary><div data-h="a3"></div></details>
+        <details><summary data-t="q4"></summary><div data-h="a4"></div></details>
+        <details><summary data-t="q5"></summary><div data-h="a5"></div></details>
+        <details><summary data-t="q6"></summary><div data-h="a6"></div></details>
+        <details><summary data-t="q7"></summary><div data-h="a7"></div></details>
+        <details><summary data-t="q8"></summary><div data-h="a8"></div></details>
+      </div></div>
+  </section>
+
+  <section class="manifesto" data-ceu="#3d0227" data-tom="escuro">
+    <div class="txt"><h2 data-t="manifesto"></h2><p class="lide" data-t="manifestoText"></p></div>
+    <div class="palco" data-vista="noite"></div>
+  </section>
+
+  <section class="contato" id="contato" data-ceu="#ff97b3">
+    <div class="palco" data-vista="porta"></div>
+    <div class="txt">
+      <h2 data-t="contactTitle">Vamos conversar?</h2>
+      <p><span data-t="hoursLabel"></span>: <span data-t="hours"></span></p>
+      <a class="botao" data-wa href="#" data-t="waMain">Conversar no WhatsApp</a>
+      <p class="ou" data-t="contactText"></p>
+      <form name="contato" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="contato"><input type="hidden" name="subject" value="Novo contato pelo site — Yara Rodrigues">
+        <p class="pote" aria-hidden="true"><label><span data-t="honeypot"></span> <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <label><span data-t="name">Nome completo</span><input name="nome" autocomplete="name" required></label>
+        <label><span data-t="emailLabel">E-mail</span><input type="email" name="email" autocomplete="email" required></label>
+        <label><span data-t="whatsappLabel">WhatsApp</span><input type="tel" name="whatsapp" autocomplete="tel" required></label>
+        <label><span data-t="message">Como posso te ajudar?</span><textarea name="mensagem" rows="3" required></textarea></label>
+        <label class="aceite"><input type="checkbox" name="consentimento" value="sim" required><span data-t="consent"></span></label>
+        <button class="botao" type="submit" data-t="formCta">Quero agendar minha conversa</button>
+        <p class="status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <img src="img/logo-areia.webp" alt="Yara Rodrigues" width="566" height="192" loading="lazy">
+  <p data-t="footerText"></p>
+  <nav aria-label="Rodapé"><a href="#sobre" data-t="navAbout"></a><a href="#ajuda" data-t="navHelp"></a><a href="#duvidas" data-t="navFaq"></a><a data-insta href="#">Instagram</a></nav>
+  <small>© <span data-ano></span> Yara Rodrigues · <span data-t="footerRole"></span> · CRP 06/222615</small>
+</footer>
+
+<a class="zap" data-wa href="#contato" data-aria="whatsappAria" aria-label="Conversar pelo WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2a9.84 9.84 0 0 0-8.42 14.93L2.05 22l5.2-1.53A9.95 9.95 0 1 0 12.04 2Zm0 17.91a7.9 7.9 0 0 1-4.03-1.1l-.29-.17-3.08.91.92-3-.19-.3a7.83 7.83 0 1 1 6.67 3.66Zm4.34-5.86c-.24-.12-1.41-.7-1.63-.78-.22-.08-.38-.12-.54.12-.16.24-.62.78-.76.94-.14.16-.28.18-.52.06a6.48 6.48 0 0 1-1.92-1.18 7.2 7.2 0 0 1-1.33-1.66c-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.19-.47-.39-.4-.54-.41h-.46c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.69 2.58 4.09 3.62.57.25 1.02.39 1.37.5.57.18 1.09.16 1.51.1.46-.07 1.41-.58 1.61-1.14.2-.56.2-1.04.14-1.14-.06-.1-.22-.16-.46-.28Z"/></svg></a>
+
+<script src="js/textos.js"></script>
+<script src="js/extra.js"></script>
+<script src="js/base.js"></script>
+<script src="js/foto-local.js"></script>
+<script src="js/three.js"></script>
+<script src="js/ape.js"></script>
+</body>
+</html>
