@@ -316,8 +316,8 @@
 
     var geral = ia === 0 ? 1 - suave(.05, .25, m) : 0; caixaRot.style.opacity = geral; caixaRot.style.visibility = geral > .05 ? 'visible' : 'hidden';
     if (geral > .05) rotulos.forEach(function (a) {
-      var nm = a.dataset.sala; pj.set(CENTRO[nm][0], (nm === 'porta' ? 3.9 : nm === 'cafe' || nm === 'armario' ? 2.9 : 3.5) + grupos[nm].position.y, CENTRO[nm][1] - (nm === 'porta' ? 2.4 : nm === 'sessao' && innerWidth < 700 ? 1.6 : 0)).project(cam);
-      a.style.transform = 'translate(' + ((pj.x + 1) / 2 * W).toFixed(1) + 'px,' + ((1 - pj.y) / 2 * H).toFixed(1) + 'px) translate(-50%,-100%)';
+      var nm = a.dataset.sala; pj.set(CENTRO[nm][0], (nm === 'porta' ? 3.9 : nm === 'cafe' || nm === 'armario' ? 2.9 : 3.5) + grupos[nm].position.y, CENTRO[nm][1] - (nm === 'porta' ? 2.4 : nm === 'sessao' && W < 1300 ? 1.6 : 0)).project(cam);
+      var lw = a.offsetWidth / 2 + 10; a.style.transform = 'translate(' + Math.min(W - lw, Math.max(lw, (pj.x + 1) / 2 * W)).toFixed(1) + 'px,' + ((1 - pj.y) / 2 * H).toFixed(1) + 'px) translate(-50%,-100%)';
     });
     if (!coberta) rend.render(cena, cam);
     var rp = percurso.getBoundingClientRect(); coberta = rp.top <= 0 && rp.bottom >= H; relogio.classList.toggle('fora', rp.top < H * .75 && rp.bottom > H * .25);
